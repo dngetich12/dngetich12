@@ -6,7 +6,7 @@ I work on whether a credit model's probabilities can be trusted, not only whethe
 
 ## Selected work
 
-**Working paper: calibration, SMOTE and explanation stability in credit scoring**
+**Working paper: calibration, SMOTE and explanation stability in credit scoring**  
 Logistic regression, random forest and XGBoost on three public credit datasets, with repeated runs and paired tests. SMOTE degrades calibration, Platt scaling repairs reliability but not the resolution lost, and explanation stability differs between models.
 - Paper: [SSRN 6387480](https://doi.org/10.2139/ssrn.6387480)
 - Code and results: [creditrisk-paper-code](https://github.com/dngetich12/creditrisk-paper-code)
